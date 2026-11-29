@@ -1,0 +1,37 @@
+{
+  "project": "Adult income classification (OpenML adult v2)",
+  "model": "LogisticRegression(max_iter=1000)",
+  "seed": 42,
+  "rows_raw": 48842,
+  "rows_after_dedup": 48790,
+  "duplicates_removed": 52,
+  "n_train": 39032,
+  "n_test": 9758,
+  "n_features": 16,
+  "positive_class_rate_test": 0.23754867800778848,
+  "accuracy": 0.820352531256405,
+  "f1_score": 0.5253181695098835,
+  "train_seconds": 1.4506220000330359,
+  "inference_latency_ms_median_1row": 0.48194994451478124,
+  "model_size_kb": 1.4052734375,
+  "dataset_sha256": "ea800b0a8929e0f778c76354ec30fd41d6210d7627df3f5676ca0436fc2f6271",
+  "validation": {
+    "age_violations": 0,
+    "hours_violations": 0,
+    "capital_gain_violations": 0,
+    "capital_loss_violations": 0,
+    "question_mark_cells": 0,
+    "nan_cells_per_column": {
+      "workclass": 2799,
+      "occupation": 2809,
+      "native-country": 857
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "sklearn": "1.8.0",
+    "pandas": "3.0.1",
+    "numpy": "2.4.3"
+  },
+  "total_runtime_seconds": 2.1352229999611154
+}

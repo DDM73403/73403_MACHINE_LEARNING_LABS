@@ -1,0 +1,17 @@
+{
+  "backend": "onednn",
+  "fp32_baseline": {
+    "accuracy_pct": 91.95,
+    "size_kb": 3854.4423828125,
+    "size_gzip_kb": 3583.7978515625,
+    "latency_b1_ms": 0.706349965184927,
+    "latency_b128_ms": 59.43834997015074
+  },
+  "dynamic_int8": {
+    "accuracy_pct": 91.93,
+    "size_kb": 1241.3681640625,
+    "size_gzip_kb": 1005.74609375,
+    "latency_b1_ms": 0.7897999603301287,
+    "latency_b128_ms": 58.46889998065308
+  }
+}

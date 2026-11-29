@@ -1,0 +1,13 @@
+{
+  "opset": 17,
+  "onnxruntime_version": "1.32.0",
+  "max_abs_diff": 1.9073486328125e-05,
+  "tolerance": 0.0001,
+  "passes": true,
+  "ort_accuracy_pct": 91.95,
+  "onnx_size_kb": 3852.916015625,
+  "ort_latency_b1_ms": 0.2392000169493258,
+  "ort_latency_b128_ms": 18.190399976447225,
+  "torch_latency_b1_ms": 0.6132000125944614,
+  "torch_latency_b128_ms": 60.663699987344444
+}

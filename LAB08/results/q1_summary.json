@@ -1,0 +1,15 @@
+{
+  "model": "baseline",
+  "layer": "conv3.weight",
+  "shape": [
+    128,
+    64,
+    3,
+    3
+  ],
+  "mse_ratio_pertensor_over_perchannel": {
+    "8": 5.910417292711868,
+    "4": 5.811275111619742,
+    "2": 1.335477579178928
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "backend": "onednn",
+  "calibration_images": 500,
+  "static_int8": {
+    "accuracy_pct": 88.98,
+    "size_kb": 991.0654296875,
+    "size_gzip_kb": 894.4306640625,
+    "latency_b1_ms": 0.696200062520802,
+    "latency_b128_ms": 12.963000044692308
+  },
+  "ablation_5_images_acc_pct": 89.07,
+  "ablation_single_class_acc_pct": 88.37
+}

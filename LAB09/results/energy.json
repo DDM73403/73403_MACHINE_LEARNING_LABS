@@ -1,0 +1,18 @@
+[
+  {
+    "name": "training_1_epoch",
+    "seconds": 29.10329540001112,
+    "samples": 60000,
+    "energy_kwh": 0.0001931740777775651,
+    "co2_kg": 0.00011370226217987482,
+    "joules_per_sample": 0.011590444666653906
+  },
+  {
+    "name": "inference_200k_samples",
+    "seconds": 38.15680289999,
+    "samples": 200000,
+    "energy_kwh": 0.00023269752361209517,
+    "co2_kg": 0.00013696576239807923,
+    "joules_per_sample": 0.004188555425017713
+  }
+]

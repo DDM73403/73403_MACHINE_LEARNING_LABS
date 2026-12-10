@@ -3,3 +3,4 @@ venv/
 __pycache__/
 *.pyc
 LAB10/data/raw/
+LAB10/logs/loadtest_requests.jsonl

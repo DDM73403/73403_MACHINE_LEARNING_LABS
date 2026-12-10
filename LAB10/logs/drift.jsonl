@@ -1,0 +1,2 @@
+{"time": "2026-12-10T20:47:54.344004+00:00", "level": "OK", "n_recent": 200, "ks_stat": 0.0944, "ks_p_value": 0.06111, "psi": 0.0726, "alert": false}
+{"time": "2026-12-10T20:47:55.345775+00:00", "level": "ALERT", "n_recent": 200, "ks_stat": 0.7376, "ks_p_value": 7.372e-107, "psi": 8.516, "alert": true, "message": "DRIFT ALERT: KS p=7.37e-107 (<0.01) or PSI=8.516 (>0.2)"}

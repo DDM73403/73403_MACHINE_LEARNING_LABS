@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+torchvision
+pytest
+httpx
+locust
+scipy
+numpy
+pandas

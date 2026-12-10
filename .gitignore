@@ -2,3 +2,4 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+LAB10/data/raw/

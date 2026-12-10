@@ -5,7 +5,7 @@ from src.model import load_model
 from src.preprocess import to_tensor
 
 LAB8_ACCURACY = 0.9195              # Lab 8 baseline (results/variants.md)
-THRESHOLD = LAB8_ACCURACY - 0.02    # = 0.8995
+THRESHOLD = 0.99    # DELIBERATE FAILURE for CI demo
 
 
 def test_accuracy_on_fixed_1000_images():
